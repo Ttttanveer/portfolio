@@ -1,8 +1,8 @@
 .bout_me{
     background-color: rgb(255, 226, 244);
     padding: 20px;
-    margin-left: 10%;
-    margin-right: 10%;
+    margin-left: 15%;
+    margin-right: 15%;
     border-radius: 10px;
 }
 .bout_me > div {
@@ -11,10 +11,14 @@
 .bout_photo img {
     width: 450px;
     height: auto;
+    padding-right:10% ;
 }
 .bout_text{
     padding-left: 10%;
     padding-right: 10%;
+}
+.bout_text > div {
+    display: flex;
 }
 .bout{
     padding-left:10%;
