@@ -1,0 +1,21 @@
+.bout_me{
+    background-color: rgb(255, 226, 244);
+    padding: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    border-radius: 10px;
+}
+.bout_me > div {
+    display: flex;
+}
+.bout_photo img {
+    width: 450px;
+    height: auto;
+}
+.bout_text{
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.bout{
+    padding-left:10%;
+}
