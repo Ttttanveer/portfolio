@@ -8,10 +8,15 @@
 .bout_me > div {
     display: flex;
 }
+.bout_photo{
+    padding-right: 15%;
+    padding-left: 10%;
+}
 .bout_photo img {
-    width: 450px;
+    width: 250px;
     height: auto;
-    padding-right:10% ;
+    margin-right:30% ;
+    padding: auto;
 }
 .bout_text{
     padding-left: 10%;
