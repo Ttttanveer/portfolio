@@ -34,7 +34,7 @@
 .ml{
     margin-right: 10px;
 }
-.project{
+.cont{
     background-color: rgb(255, 226, 244);
     padding: 20px;
     margin-left: 15%;
@@ -48,6 +48,12 @@
     height:60px
 }
 .project-container{
+    margin: 20px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    width: 300px;
+}
+.skill-container{
     margin: 20px;
     border-radius: 10px;
     background-color: #ffffff;
